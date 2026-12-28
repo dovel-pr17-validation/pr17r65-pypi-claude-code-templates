@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T10:02:18.264056+00:00",
-  "totalJobs": 769,
+  "lastUpdated": "2026-12-28T11:09:27.652640+00:00",
+  "totalJobs": 768,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,31 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "gr-binance-5002565101",
+      "company": "Binance",
+      "position": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
+      "location": "Hong Kong · Singapore · Taiwan",
+      "locations": [
+        "Hong Kong",
+        "Singapore",
+        "Taiwan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
+      "postedAt": "2026-12-28T00:16:09-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
       "company": "GitLab",
@@ -346,32 +371,6 @@
         "Node.js",
         "Cursor",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-binance-5002607101",
-      "company": "Binance",
-      "position": "Android Engineer（APAC - Remote)",
-      "location": "Hong Kong · Taiwan",
-      "locations": [
-        "Hong Kong",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002607101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002607101",
-      "postedAt": "2026-12-23T22:26:04-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "Kotlin",
-        "Java",
-        "Redis"
       ],
       "companyIcon": ""
     },
@@ -1113,31 +1112,6 @@
         "Docker",
         "Kubernetes",
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-binance-5002565101",
-      "company": "Binance",
-      "position": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
-      "location": "Hong Kong · Singapore · Taiwan",
-      "locations": [
-        "Hong Kong",
-        "Singapore",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
-      "postedAt": "2026-12-23T08:02:11-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor",
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -1913,19 +1887,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-7778975",
+      "id": "gr-mongodb-8036348",
       "company": "MongoDB",
       "position": "Senior Administrator - Business Systems",
-      "location": "India",
+      "location": "Gurugram",
       "locations": [
-        "India"
+        "Gurugram"
       ],
       "remote": false,
       "salary": "",
-      "description": "We are looking to speak to candidates who are based in India for our hybrid working model. About MongoDB The database market is massive, and MongoDB is at the head of its disruption. The MongoDB community is transforming industries and empowering developers to build amazing applications that people...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7778975",
+      "description": "The IT SaaS Engineering Team plays a critical role in optimizing MongoDB sales processes, streamlining customer interactions, and maximizing the efficiency of our sales efforts. By leveraging Salesforce, the team ensures that business users have the tools, automation, security, and governance...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8036348",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=7778975",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8036348",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
@@ -6630,29 +6604,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8052685",
-      "company": "Samsara",
-      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
-      "location": "Remote - Poland",
-      "locations": [
-        "Remote - Poland"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "postedAt": "2026-12-13T07:45:00-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "GraphQL",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-coinbase-8477646",
       "company": "Coinbase",
       "position": "Senior Technical Program Manager, Onboarding, Growth & Yield",
@@ -7140,6 +7091,29 @@
         "Node.js",
         "Cursor",
         "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5002673101",
+      "company": "Binance",
+      "position": "Java Backend Engineer, Global Travel Rule (GTR)",
+      "location": "Hong Kong · Singapore",
+      "locations": [
+        "Hong Kong",
+        "Singapore"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
+      "postedAt": "2026-12-10T22:53:56-05:00",
+      "tags": [
+        "Claude Code",
+        "AWS",
         "Java"
       ],
       "companyIcon": ""
@@ -10090,7 +10064,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/9b302514-f39b-4131-8c04-be80439ccb87",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/9b302514-f39b-4131-8c04-be80439ccb87",
@@ -10115,7 +10089,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/221d24a1-de0b-4479-a0dc-0c0f80106c93",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/221d24a1-de0b-4479-a0dc-0c0f80106c93",
@@ -10140,7 +10114,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96",
@@ -10616,19 +10590,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-8011040003",
+      "id": "gr-affirm-8011038003",
       "company": "Affirm",
       "position": "Staff Product Manager, Consumer Growth Loyalty",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -10637,19 +10611,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829427003",
+      "id": "gr-affirm-7829429003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote US",
+      "location": "Remote Canada",
       "locations": [
-        "Remote US"
+        "Remote Canada"
       ],
       "remote": true,
-      "salary": "$230,000 - $290,000",
+      "salary": "$181,000 - $241,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -16601,7 +16575,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/bcb6c67a-cc8e-4f4b-9b33-0b813e6c72d4",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/bcb6c67a-cc8e-4f4b-9b33-0b813e6c72d4",
@@ -17654,7 +17628,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/7f67f0ae-295c-47a0-a622-50f5323cb9fb",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/7f67f0ae-295c-47a0-a622-50f5323cb9fb",
@@ -18871,7 +18845,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/cfa1bfa4-e3de-4024-8ecb-431c4dc8418b",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/cfa1bfa4-e3de-4024-8ecb-431c4dc8418b",
@@ -18889,7 +18863,7 @@
     {
       "id": "le-pigment-82144cf5-b990-4625-8d1a-54c4752ae529",
       "company": "Pigment",
-      "position": "EPM Technical Account Manager - Paris",
+      "position": "Customer Success Architect, EPM - Paris",
       "location": "Paris",
       "locations": [
         "Paris"
