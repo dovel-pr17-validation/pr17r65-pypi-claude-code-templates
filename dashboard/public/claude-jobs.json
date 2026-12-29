@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T11:09:27.652640+00:00",
-  "totalJobs": 768,
+  "lastUpdated": "2026-12-29T10:44:22.693032+00:00",
+  "totalJobs": 771,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,324 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "le-ciandt-5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "company": "Ciandt",
+      "position": "[Job - 33039] Developer .NET Master, Brazil",
+      "location": "Brazil",
+      "locations": [
+        "Brazil"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC,...",
+      "applyUrl": "https://jobs.lever.co/ciandt/5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/ciandt/5e5a57c8-133f-4c32-afa6-5ea8cbf43325",
+      "postedAt": "2026-12-29T10:15:00.802000+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Azure",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-kimchi-4566955009",
+      "company": "Kimchi",
+      "position": "Senior Forward Deployed Engineer | APAC | Kimchi",
+      "location": "Bengaluru, Karnataka, India · Delhi, India · Mumbai Central, Maharashtra, India · Seoul, Seoul, South Korea · Singapore",
+      "locations": [
+        "Bengaluru, Karnataka, India",
+        "Delhi, India",
+        "Mumbai Central, Maharashtra, India",
+        "Seoul, Seoul, South Korea",
+        "Singapore"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "About Kimchi.dev Kimchi.dev is the governed software factory built on CAST AI's Kubernetes and GPU heritage, with enterprise customers like Akamai, Cisco, Roku, Swisscom, and Hugging Face. It runs plan, code, review, test, deploy, and monitor in one continuous loop under customer rules, models, and...",
+      "applyUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
+      "postedAt": "2026-12-29T05:37:22-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5059694101",
+      "company": "Binance",
+      "position": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
+      "location": "Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan",
+      "locations": [
+        "Australia",
+        "Hong Kong",
+        "Malaysia",
+        "New Zealand",
+        "Singapore",
+        "Taiwan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
+      "postedAt": "2026-12-29T04:28:53-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "AWS",
+        "Kubernetes",
+        "Redis",
+        "MySQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5088011101",
+      "company": "Binance",
+      "position": "Senior Android Engineer (AI-Driven Development)— Regional Exchange Apps ",
+      "location": "Hong Kong · Singapore · Taiwan",
+      "locations": [
+        "Hong Kong",
+        "Singapore",
+        "Taiwan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5088011101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5088011101",
+      "postedAt": "2026-12-28T21:37:29-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Cursor",
+        "Copilot",
+        "Kotlin",
+        "Java",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8198911003",
+      "company": "Engine",
+      "position": "Head of Product, Travel",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8198911003",
+      "postedAt": "2026-12-28T19:00:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8222764003",
+      "company": "Engine",
+      "position": "Sr. Product Manager, Travel Programs Data Products",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+      "postedAt": "2026-12-28T18:53:36-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-7999646003",
+      "company": "Engine",
+      "position": "Senior Product Manager, Growth",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/7999646003",
+      "postedAt": "2026-12-28T18:06:33-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-engine-8017121003",
+      "company": "Engine",
+      "position": "Head of Product, Growth",
+      "location": "Remote - US",
+      "locations": [
+        "Remote - US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's...",
+      "applyUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/engine/jobs/8017121003",
+      "postedAt": "2026-12-28T17:54:07-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-robotsandpencils-5479769008",
+      "company": "Robots and Pencils",
+      "position": " Principal Applied Scientist ",
+      "location": "US Remote",
+      "locations": [
+        "US Remote"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "We're looking for a Principal Applied Scientist to lead the design and build of an evaluation framework for an enterprise planner-based agent. You will work directly with the client's engineering team to benchmark their agent across planner models, executor LLMs and inference optimization levers....",
+      "applyUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5479769008",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5479769008",
+      "postedAt": "2026-12-28T15:59:57-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-robotsandpencils-5517102008",
+      "company": "Robots and Pencils",
+      "position": "Principal Data Scientist",
+      "location": "Remote, Canada",
+      "locations": [
+        "Remote, Canada"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "We're looking for a Principal Applied Scientist to lead the design and build of an evaluation framework for an enterprise planner-based agent. You will work directly with the client's engineering team to benchmark their agent across planner models, executor LLMs and inference optimization levers....",
+      "applyUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5517102008",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5517102008",
+      "postedAt": "2026-12-28T15:56:41-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5505956008",
+      "company": "Anthropic",
+      "position": "Engineering Manager, Multi-Agent Systems",
+      "location": "San Francisco, CA",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Anthropic's Infrastructure organization builds and operates the systems that train, serve, and secure our AI models. We are building a multi-agent swarm: an agent harness in which teams of Claude agents plan work, coordinate with each other, and carry out real infrastructure tasks from start to...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "postedAt": "2026-12-28T11:53:33-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "gr-accenturefederalservices-4738856006",
+      "company": "Accenture Federal Services",
+      "position": "Microsoft Power Platform App Maker (Developer/Engineer)",
+      "location": "Washington, DC",
+      "locations": [
+        "Washington, DC"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "At Accenture Federal Services, nothing matters more than helping the US federal government make the nation stronger and safer and life better for people. Our 13,000+ people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense,...",
+      "applyUrl": "https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006",
+      "postedAt": "2026-12-28T10:01:45-05:00",
+      "tags": [
+        "Claude Code",
+        "Azure",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-samsara-8052685",
+      "company": "Samsara",
+      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+      "location": "Remote - Poland",
+      "locations": [
+        "Remote - Poland"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "postedAt": "2026-12-28T08:15:01-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "GraphQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-binance-5002565101",
       "company": "Binance",
@@ -393,31 +711,6 @@
         "Claude Code"
       ],
       "companyIcon": "https://intercom.com/favicon.ico"
-    },
-    {
-      "id": "anth-5505956008",
-      "company": "Anthropic",
-      "position": "Engineering Manager, Multi-Agent Systems",
-      "location": "San Francisco, CA",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic's Infrastructure organization builds and operates the systems that train, serve, and secure our AI models. We are building a multi-agent swarm: an agent harness in which teams of Claude agents plan work, coordinate with each other, and carry out real infrastructure tasks from start to...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
-      "postedAt": "2026-12-23T20:27:11-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
       "id": "anth-5469291008",
@@ -1049,39 +1342,6 @@
         "TypeScript",
         "JavaScript",
         "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-kimchi-4566955009",
-      "company": "Kimchi",
-      "position": "Senior Forward Deployed Engineer | APAC | Kimchi",
-      "location": "Bengaluru, Karnataka, India · Delhi, India · Mumbai Central, Maharashtra, India · Seoul, Seoul, South Korea · Singapore",
-      "locations": [
-        "Bengaluru, Karnataka, India",
-        "Delhi, India",
-        "Mumbai Central, Maharashtra, India",
-        "Seoul, Seoul, South Korea",
-        "Singapore"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "About Kimchi.dev Kimchi.dev is the governed software factory built on CAST AI's Kubernetes and GPU heritage, with enterprise customers like Akamai, Cisco, Roku, Swisscom, and Hugging Face. It runs plan, code, review, test, deploy, and monitor in one continuous loop under customer rules, models, and...",
-      "applyUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/kimchi/jobs/4566955009",
-      "postedAt": "2026-12-23T09:29:38-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker",
-        "Kubernetes",
         "Cursor"
       ],
       "companyIcon": ""
@@ -1785,28 +2045,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-robotsandpencils-5517102008",
-      "company": "Robots and Pencils",
-      "position": "Principal Data Scientist",
-      "location": "Remote, Canada",
-      "locations": [
-        "Remote, Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "We're looking for a Principal Applied Scientist to lead the design and build of an evaluation framework for an enterprise planner-based agent. You will work directly with the client's engineering team to benchmark their agent across planner models, executor LLMs and inference optimization levers....",
-      "applyUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5517102008",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5517102008",
-      "postedAt": "2026-12-22T09:58:25-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-mongodb-8323296",
       "company": "MongoDB",
       "position": "Engineering Manager, Customer Tools ",
@@ -1996,28 +2234,26 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-8404811",
+      "id": "gr-mongodb-8401912",
       "company": "MongoDB",
       "position": "Senior Solutions Architect - Application Modernisation",
-      "location": "Brazil · Mexico · Mexico City",
+      "location": "Cork, Ireland · Dublin · London",
       "locations": [
-        "Brazil",
-        "Mexico",
-        "Mexico City"
+        "Cork, Ireland",
+        "Dublin",
+        "London"
       ],
       "remote": false,
       "salary": "",
-      "description": "AMP Solutions Architect MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "description": "MongoDB's Application Modernization Platform (AMP) team aims to grow the adoption of MongoDB by accelerating the rate at which legacy applications built on RDBMS can be modernized to MongoDB. The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
         "Python",
         "Node.js",
-        "AWS",
-        "Azure",
         "Docker",
         "Cursor",
         "Copilot",
@@ -3941,29 +4177,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-boosta-5047515101",
-      "company": "Boosta",
-      "position": "Junior AI Engineer",
-      "location": "Remote, Ukraine",
-      "locations": [
-        "Remote, Ukraine"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Hi! We are Boosta, a holding tech company that creates, develops, and invests in digital businesses with global potential. Today, we collaborate with over 800 specialists from different parts of the world, and millions of users use our products and services. We are currently looking for an Junior...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/boosta/jobs/5047515101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/boosta/jobs/5047515101",
-      "postedAt": "2026-12-17T13:03:06-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-quintoandar-4472488009",
       "company": "Grupo QuintoAndar",
       "position": "Grupo QuintoAndar | Staff Software, Backend",
@@ -4184,19 +4397,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-8009627003",
+      "id": "gr-axon-8222715003",
       "company": "Axon",
       "position": "Staff Site Reliability Engineer",
-      "location": "Seattle, Washington, United States",
+      "location": "Atlanta, Georgia, United States",
       "locations": [
-        "Seattle, Washington, United States"
+        "Atlanta, Georgia, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -5267,33 +5480,6 @@
       "companyIcon": "https://stripe.com/favicon.ico"
     },
     {
-      "id": "gr-stripe-8233889",
-      "company": "Stripe",
-      "position": "Offensive Security Engineer",
-      "location": "US - Remote",
-      "locations": [
-        "US - Remote"
-      ],
-      "remote": true,
-      "salary": "$170,400 – $255,700",
-      "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase...",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8233889",
-      "source": "Greenhouse",
-      "sourceUrl": "https://stripe.com/jobs/search?gh_jid=8233889",
-      "postedAt": "2026-12-15T17:31:47-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": "https://stripe.com/favicon.ico"
-    },
-    {
       "id": "gr-stripe-8395851",
       "company": "Stripe",
       "position": "Forward Deployed AI Accelerator, Marketing",
@@ -5408,7 +5594,7 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-toast-8333416",
+      "id": "gr-toast-8038744",
       "company": "Toast",
       "position": "Android Software Engineer",
       "location": "Dublin, Ireland",
@@ -5418,9 +5604,9 @@
       "remote": false,
       "salary": "",
       "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Are you interested in using the latest technology to help our customers build amazing relationships with their...",
-      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "source": "Greenhouse",
-      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "postedAt": "2026-12-15T16:03:41-05:00",
       "tags": [
         "Claude Code",
@@ -6989,37 +7175,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-binance-5059694101",
-      "company": "Binance",
-      "position": "DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote",
-      "location": "Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan",
-      "locations": [
-        "Australia",
-        "Hong Kong",
-        "Malaysia",
-        "New Zealand",
-        "Singapore",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5059694101",
-      "postedAt": "2026-12-10T22:54:02-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "AWS",
-        "Kubernetes",
-        "Redis",
-        "MySQL",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-binance-5073128101",
       "company": "Binance",
       "position": "Full Stack Engineer — Recommendation Engine",
@@ -7091,29 +7246,6 @@
         "Node.js",
         "Cursor",
         "Copilot",
-        "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-binance-5002673101",
-      "company": "Binance",
-      "position": "Java Backend Engineer, Global Travel Rule (GTR)",
-      "location": "Hong Kong · Singapore",
-      "locations": [
-        "Hong Kong",
-        "Singapore"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
-      "postedAt": "2026-12-10T22:53:56-05:00",
-      "tags": [
-        "Claude Code",
-        "AWS",
         "Java"
       ],
       "companyIcon": ""
@@ -7422,27 +7554,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5486780008",
-      "company": "Anthropic",
-      "position": "Applied AI Architect, Beneficial Deployment",
-      "location": "Sydney, Australia",
-      "locations": [
-        "Sydney, Australia"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "postedAt": "2026-12-10T15:06:58-05:00",
-      "tags": [
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5486776008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -7456,6 +7567,27 @@
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "postedAt": "2026-12-10T15:06:58-05:00",
+      "tags": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5486780008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Beneficial Deployment",
+      "location": "Sydney, Australia",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
       "postedAt": "2026-12-10T15:06:58-05:00",
       "tags": [
         "Claude Code",
@@ -10155,28 +10287,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-robotsandpencils-5479769008",
-      "company": "Robots and Pencils",
-      "position": " Principal Applied Scientist ",
-      "location": "US Remote",
-      "locations": [
-        "US Remote"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "We're looking for a Principal Applied Scientist to lead the design and build of an evaluation framework for an enterprise planner-based agent. You will work directly with the client's engineering team to benchmark their agent across planner models, executor LLMs and inference optimization levers....",
-      "applyUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5479769008",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5479769008",
-      "postedAt": "2026-12-02T14:54:07-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-robotsandpencils-5485878008",
       "company": "Robots and Pencils",
       "position": "Sr. AI Product Manager",
@@ -10295,27 +10405,6 @@
         "Cursor",
         "Copilot",
         "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-veeamsoftware-4902343101",
-      "company": "Veeam Software",
-      "position": "Junior Marketing Data Analyst ",
-      "location": "Bucharest, Romania",
-      "locations": [
-        "Bucharest, Romania"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4902343101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4902343101",
-      "postedAt": "2026-12-02T11:16:16-05:00",
-      "tags": [
-        "Claude Code",
-        "Python"
       ],
       "companyIcon": ""
     },
@@ -10534,32 +10623,6 @@
         "Python",
         "Go",
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-affirm-8036613003",
-      "company": "Affirm",
-      "position": "Security Risk Management Lead",
-      "location": "Remote Canada",
-      "locations": [
-        "Remote Canada"
-      ],
-      "remote": true,
-      "salary": "$133,000 - $183,000",
-      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About Affirm At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time,...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8036613003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8036613003",
-      "postedAt": "2026-12-01T14:26:48-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Cursor",
-        "Copilot"
       ],
       "companyIcon": ""
     },
