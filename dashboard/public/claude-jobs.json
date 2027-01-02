@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T10:54:35.738935+00:00",
-  "totalJobs": 769,
+  "lastUpdated": "2027-01-02T10:09:32.274352+00:00",
+  "totalJobs": 770,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -80,6 +80,33 @@
         "MCP"
       ],
       "companyIcon": "https://clickup.com/favicon.ico"
+    },
+    {
+      "id": "rok-remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "company": "VetsEZ",
+      "position": "Applied AI Solution Architect (Remote Opportunity)",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio. The...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "postedAt": "2026-12-31T20:45:02+00:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "AWS",
+        "Azure",
+        "Cursor",
+        "Copilot",
+        "MCP"
+      ],
+      "companyIcon": ""
     },
     {
       "id": "le-PocketHealth-88101f58-eeda-4d06-9ddb-c8e8feeefad5",
@@ -1091,19 +1118,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359994",
+      "id": "gr-samsara-8359997",
       "company": "Samsara",
       "position": "Lead Design Engineer",
-      "location": "Remote - US",
+      "location": "Remote - Canada",
       "locations": [
-        "Remote - US"
+        "Remote - Canada"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "postedAt": "2026-12-29T10:01:54-05:00",
       "tags": [
         "Claude Code",
@@ -1214,19 +1241,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8109358",
+      "id": "gr-samsara-7752678",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "postedAt": "2026-12-29T10:01:54-05:00",
       "tags": [
         "Claude Code",
@@ -5152,19 +5179,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-7981676003",
+      "id": "gr-axon-7902820003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Boston, Massachusetts, United States",
       "locations": [
-        "Scottsdale, Arizona, United States"
+        "Boston, Massachusetts, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -7984,27 +8011,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5486780008",
-      "company": "Anthropic",
-      "position": "Applied AI Architect, Beneficial Deployment",
-      "location": "Sydney, Australia",
-      "locations": [
-        "Sydney, Australia"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "postedAt": "2026-12-10T15:06:58-05:00",
-      "tags": [
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5486776008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -8018,6 +8024,27 @@
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "postedAt": "2026-12-10T15:06:58-05:00",
+      "tags": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5486780008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Beneficial Deployment",
+      "location": "Sydney, Australia",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and research institutes in APAC get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
       "postedAt": "2026-12-10T15:06:58-05:00",
       "tags": [
         "Claude Code",
